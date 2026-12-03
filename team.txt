@@ -1,0 +1,24 @@
+// File with team details and who did which part of the code
+SECTION:       S13
+
+ZIP_FILE:      A3_S13_Part1_Maya_20251039_20251072_20251147_20251421.zip
+
+ID1:           20251039
+NAME1:         Adham Saied Ahmed Mohammed
+FILES1:        Memory_Board.h, Memory_Board.cpp
+
+ID2:           20251072
+NAME2:         Aya Mohamed Hassan Abdelhamid
+FILES2:        Memory_UI.h, Memory_UI.cpp
+
+ID3:           20251147
+NAME3:         Radwa Adel Ibrahim Soliman
+FILES3:        Numerical_Board.h, Numerical_Board.cpp, main.cpp
+
+ID4:           20251421
+NAME4:         Malak Mustafa Megahed Mortada
+FILES4:        Numerical_UI.h, Numerical_UI.cpp
+
+GITHUB:        https://github.com/radwaadelibrahim54-alt/CS213-A3-BoardGames
+VIDEO_DESIGN:  
+VIDEO_GUI:     
